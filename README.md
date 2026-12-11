@@ -1,15 +1,20 @@
 # Hi, I'm Amir
 
-I’m building **PartArena**, a Persian-language storefront concept for automotive parts and tuning.
+**Web & Application Developer**
 
-## Featured project — PartArena
+I build responsive websites and applications with modern frontend tools.
 
-[Open the live demo](https://partarena-store.netlify.app)
+**Technologies:** React · Next.js · JavaScript · Vite · Tailwind CSS
 
-Built with React, Next.js, Vite, and Tailwind CSS.
+## Selected work
 
-### Selected screens
-
-![PartArena storefront preview](./assets/partarena-home-preview.png)
-
-![PartArena product detail preview](./assets/partarena-product-preview.png)
+<table>
+  <tr>
+    <td><img src="./assets/01-cover.jpg" alt="Storefront cover" width="100%"></td>
+    <td><img src="./assets/02-homepage.jpg" alt="Full homepage" width="100%"></td>
+  </tr>
+  <tr>
+    <td><img src="./assets/03-catalogue.jpg" alt="Product catalogue" width="100%"></td>
+    <td><img src="./assets/04-mobile.jpg" alt="Mobile layout" width="100%"></td>
+  </tr>
+</table>
