@@ -8,13 +8,13 @@ I build responsive websites and applications with modern frontend tools.
 
 ## Selected work
 
-<table>
-  <tr>
-    <td><img src="./assets/01-cover.jpg" alt="Storefront cover" width="100%"></td>
-    <td><img src="./assets/02-homepage.jpg" alt="Full homepage" width="100%"></td>
-  </tr>
-  <tr>
-    <td><img src="./assets/03-catalogue.jpg" alt="Product catalogue" width="100%"></td>
-    <td><img src="./assets/04-mobile.jpg" alt="Mobile layout" width="100%"></td>
-  </tr>
-</table>
+![Cover of a Persian automotive parts storefront with a search bar and vehicle brands](./assets/01-cover.jpg)
+
+### Persian automotive parts storefront
+
+A responsive, right-to-left shopping experience for browsing, filtering, and comparing auto parts. I worked on the storefront interface, including the homepage, product catalogue, and mobile cart.
+
+| Homepage | Catalogue and product detail | Mobile shopping |
+| :---: | :---: | :---: |
+| [![Full homepage with vehicle brands and product collections](./assets/02-homepage.jpg)](./assets/02-homepage.jpg) | [![Catalogue filters and product detail views](./assets/03-catalogue.jpg)](./assets/03-catalogue.jpg) | [![Mobile cart and product detail views](./assets/04-mobile.jpg)](./assets/04-mobile.jpg) |
+| Search, vehicle brands, and product collections | Catalogue filters, product gallery, and brand options | Product details and cart summary |
